@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="6.1" xmlns="https://jakarta.ee/xml/ns/jakartaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_1.xsd">
+    <servlet>
+        <description>Report Servlet</description>
+        <servlet-name>ReportServlet</servlet-name>
+        <servlet-class>edu.jsu.mcis.cs425.teamproject.ReportServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ReportServlet</servlet-name>
+        <url-pattern>/main/ReportServlet</url-pattern>
+    </servlet-mapping>
+    <welcome-file-list>
+        <welcome-file>main/index.jsp</welcome-file>
+    </welcome-file-list>
+    <security-constraint>
+        <display-name>Main</display-name>
+        <web-resource-collection>
+            <web-resource-name>Main</web-resource-name>
+            <description/>
+            <url-pattern>/main/*</url-pattern>
+        </web-resource-collection>
+        <auth-constraint>
+            <description/>
+            <role-name>user</role-name>
+        </auth-constraint>
+    </security-constraint>
+    <login-config>
+        <auth-method>FORM</auth-method>
+        <form-login-config>
+            <form-login-page>/login.jsp</form-login-page>
+            <form-error-page>/login.jsp?result=false</form-error-page>
+        </form-login-config>
+    </login-config>
+    <security-role>
+        <description/>
+        <role-name>user</role-name>
+    </security-role>
+</web-app>

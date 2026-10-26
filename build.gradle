@@ -1,0 +1,35 @@
+apply plugin: 'java'
+apply plugin: 'jacoco'
+apply plugin: 'war'
+
+repositories {
+    mavenCentral()
+    maven {
+        url = "https://jaspersoft.jfrog.io/jaspersoft/third-party-ce-artifacts/"
+    }
+    maven {
+        url = uri("${projectDir}/local-repo")
+        metadataSources {
+            artifact()
+        }
+    }
+}
+
+dependencies {
+
+    providedCompile 'jakarta.platform:jakarta.jakartaee-web-api:11.0.0'
+    
+    testImplementation 'junit:junit:4.13'
+
+    implementation('net.sf.jasperreports:jasperreports:7.1.0')
+    implementation('net.sf.jasperreports:jasperreports-pdf:7.1.0')
+    implementation('net.sf.jasperreports:jasperreports-charts:7.1.0')
+    implementation('net.sf.jasperreports:jasperreports-barbecue:7.1.0')
+    implementation('net.sf.jasperreports:jasperreports-javascript:7.1.0')
+
+    implementation('com.github.cliftonlabs:json-simple:4.0.1')
+    implementation('com.mysql:mysql-connector-j:9.7.0')
+
+    implementation('jsu:tas:1.0.0')
+
+}
