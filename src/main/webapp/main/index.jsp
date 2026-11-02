@@ -30,6 +30,8 @@
     </head>
 
     <body>
+        
+        <a href="EditEmployeeServlet?id=1">Test Edit Employee (George Chapell)</a>
 
         <p>Congratulations, you have logged in successfully!</p>
 
