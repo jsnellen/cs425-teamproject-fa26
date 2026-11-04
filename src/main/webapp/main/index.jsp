@@ -39,7 +39,8 @@
     String[] attendance = {"Attendance Reports","Produce weekly Time Cards and the Hours Summary.","/main/attendance.jsp", "no"};
     String[] schedulePlanner = {"Weekly Schedule Planner","Add or change employees' weekly work schedules.",
         "/main/scheduleplanner.jsp", "no"};
-    
+    // Testing adding a test edit map to the main Menu
+   String[] testEditEmployee = {"Test Edit Employee", "Quick link to test editing employee personal profiles (George Chapell).", "/EditEmployeeServlet?id=1", "no"};
     //Build the list or the roles
     List<String []> items = new ArrayList<>();
     
@@ -48,6 +49,7 @@
         items.add(addEmployee);
         items.add(badgeLabels);
         items.add(employeeInfo);
+        items.add(testEditEmployee);
     }
     else if (supervisor) {
         items.add(dailyReport);
@@ -201,10 +203,10 @@
                 <% } %>
             </div>
             
-            <div style="margin-top: 28px; color: #2d3748; font-size: 13px;">
+            <!--<div style="margin-top: 28px; color: #2d3748; font-size: 13px;">
                 Test links:
                 <a href="EditEmployeeServlet?id=1" style="color: #4a5d4e;">Test Edit Employee (George Chapell)</a>
-            </div>
+            </div> -->
 
         </main>
 
