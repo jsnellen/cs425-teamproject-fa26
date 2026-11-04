@@ -15,6 +15,17 @@
 /*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
 /*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
 
+
+
+--
+-- Create schema tas_fa26_v2
+--
+
+CREATE DATABASE IF NOT EXISTS tas_fa26_v2;
+USE tas_fa26_v2;
+
+
+
 --
 -- Table structure for table `absenteeism`
 --
@@ -135,9 +146,9 @@ CREATE TABLE `employee` (
   `firstname` varchar(40) DEFAULT NULL,
   `middlename` varchar(40) DEFAULT NULL,
   `lastname` varchar(40) DEFAULT NULL,
-  `mainphone` varchar(20) DEFAULT NULL,
-  `homephone` varchar(20) DEFAULT NULL,
-  `emergencyphone` varchar(20) DEFAULT NULL,
+  `mainphone` varchar(40) DEFAULT NULL,
+  `homephone` varchar(40) DEFAULT NULL,
+  `emergencyphone` varchar(40) DEFAULT NULL,
   `employeetypeid` tinyint unsigned NOT NULL,
   `departmentid` tinyint unsigned DEFAULT NULL,
   `shiftid` tinyint unsigned DEFAULT NULL,
