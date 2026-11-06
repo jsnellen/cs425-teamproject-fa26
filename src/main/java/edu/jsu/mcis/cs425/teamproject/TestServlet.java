@@ -12,6 +12,17 @@ import jakarta.servlet.ServletContext;
 import jakarta.servlet.http.HttpSession;
 
 public class TestServlet extends HttpServlet {
+    
+    /*
+    
+    To test this servlet, enter the following URL into your browser:
+    
+    http://localhost:8180/CS425_TeamProject/main/TestServlet?employeeid=1
+    
+    (replace the "employeeid" parameter value with the ID of another employee
+    if you wish)
+    
+    */
 
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response) {
@@ -38,8 +49,10 @@ public class TestServlet extends HttpServlet {
             Integer id = Integer.valueOf(employeeid);
             
             EmployeeDAO dao = daoFactory.getEmployeeDAO();
+            
+            Employee employee = dao.find(id);
 
-            out.println(dao.find(id).toJson());
+            out.println(employee.toJson());
 
         }
         catch (Exception e) {
