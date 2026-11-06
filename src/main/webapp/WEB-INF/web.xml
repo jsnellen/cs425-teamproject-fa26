@@ -5,9 +5,17 @@
         <servlet-name>ReportServlet</servlet-name>
         <servlet-class>edu.jsu.mcis.cs425.teamproject.ReportServlet</servlet-class>
     </servlet>
+    <servlet>
+        <servlet-name>TestServlet</servlet-name>
+        <servlet-class>edu.jsu.mcis.cs425.teamproject.TestServlet</servlet-class>
+    </servlet>
     <servlet-mapping>
         <servlet-name>ReportServlet</servlet-name>
         <url-pattern>/main/ReportServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>TestServlet</servlet-name>
+        <url-pattern>/main/TestServlet</url-pattern>
     </servlet-mapping>
     <welcome-file-list>
         <welcome-file>main/index.jsp</welcome-file>
