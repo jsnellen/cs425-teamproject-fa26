@@ -1,7 +1,9 @@
+<%@page import="edu.jsu.mcis.cs425.tas_fa26.Employee"%>
 <%@page import="java.util.List"%>
 <%@page import="java.util.ArrayList"%>
 <%@page import="edu.jsu.mcis.cs425.teamproject.AppUtilities"%>
 <%@page import="edu.jsu.mcis.cs425.tas_fa26.dao.DAOFactory"%>
+<%@page import="edu.jsu.mcis.cs425.tas_fa26.dao.*"%>
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
 <%!
     DAOFactory daoFactory;
