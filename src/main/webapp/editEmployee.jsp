@@ -125,7 +125,7 @@
             </fieldset>
 
             <input type="submit" value="Update Account Information" style="padding: 10px 20px; font-weight: bold; cursor: pointer;">
-            <a href="main/index.jsp" style="margin-left: 15px;">Cancel and Return Home</a>
+            <a href="SelectEmployeeServlet" style="margin-left: 15px;">Cancel and Return to Roster</a>
 
         </form>
     </body>
