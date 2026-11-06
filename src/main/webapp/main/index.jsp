@@ -214,6 +214,14 @@
             </div> -->
 
         </main>
+            
+            <p>
+            Click <a target="_blank" href="<%= request.getContextPath()%>/main/ReportServlet?report=badgereport">here</a> to run a report, which opens in a new window/tab.  (This tests the JasperReport libraries and database connectivity.)
+        </p>
+        
+        <p>
+            A sample employee badge from the TAS database: <strong><%= daoFactory.getBadgeDAO().find("67637925").toString() %></strong>. (This tests the TAS libraries and database connectivity.)
+        </p>
 
         <footer id="version"></footer>
         
