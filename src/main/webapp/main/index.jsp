@@ -32,16 +32,16 @@
             + "history for the week.", "/main/punchediting.jsp", "no"};
     String [] addEmployee = {"Add New Employee", "Add a new employee to the system.", "/main/addemployee.jsp", "no"};
     String [] badgeLabels = {"Print Badge Label", "Print personalized bar code label for employee badges.", "/main/ReportServlet?report=badgereport", "yes"};
-    String [] employeeInfo = {"Employee Information", "View or make changes to an employee's name, department,"
-            + "type, shift class, or active status.", "/main/employeeinfo.jsp", "no"};
+    String [] employeeInfo = {"View Employee Information", "View an employee's name, department,"
+            + "type, shift class, or active status.", "/main/employeeInfo.jsp", "no"};
     String[] dailyReport = {"Daily Report","See which employees are present or absent at a given date and time, "
             + "by department and type.","/main/dailyreport.jsp", "no"};
     String[] attendance = {"Attendance Reports","Produce weekly Time Cards and the Hours Summary.","/main/attendance.jsp", "no"};
     String[] schedulePlanner = {"Weekly Schedule Planner","Add or change employees' weekly work schedules.",
-        "/main/scheduleplanner.jsp", "no"};
+        "/main/schedulePlanner.jsp", "no"};
     // Testing adding a test edit map to the main Menu
-   String[] testEditEmployee = {"Test Edit Employee", "Quick link to test editing employee personal profiles (George Chapell).", "/EditEmployeeServlet?id=1", "no"};
-    //Build the list or the roles
+    String[] editEmployee = {"Edit Employee Information", "Quick link to test editing employee personal profiles (George Chapell).", "/EditEmployeeServlet?id=1", "no"};
+    //Build the list of the roles
     List<String []> items = new ArrayList<>();
     
     if (administrative) {
@@ -49,7 +49,10 @@
         items.add(addEmployee);
         items.add(badgeLabels);
         items.add(employeeInfo);
-        items.add(testEditEmployee);
+        items.add(editEmployee);
+        items.add(schedulePlanner);
+        items.add(attendance);
+        items.add(dailyReport);
     }
     else if (supervisor) {
         items.add(dailyReport);
