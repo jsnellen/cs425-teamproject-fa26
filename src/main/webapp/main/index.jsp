@@ -32,7 +32,7 @@
     //Menu Items : {title, desc, path, whether or not to open in a new tab}
     String [] punchEditing = {"Punch Editing", "Manually clock an employee in or out, or view their punch"
             + "history for the week.", "/main/punchediting.jsp", "no"};
-    String [] addEmployee = {"Add New Employee", "Add a new employee to the system.", "/main/addemployee.jsp", "no"};
+    String [] addEmployee = {"Add New Employee", "Add a new employee to the system.", "/main/AddEmployeeServlet", "no"};
     String [] badgeLabels = {"Print Badge Label", "Print personalized bar code label for employee badges.", "/main/ReportServlet?report=badgereport", "yes"};
     String [] employeeInfo = {"View Employee Information", "View an employee's name, department,"
             + "type, shift class, or active status.", "/main/employeeInfo.jsp", "no"};

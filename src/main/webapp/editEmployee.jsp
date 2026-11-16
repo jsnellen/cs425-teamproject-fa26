@@ -11,8 +11,105 @@
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
         <title>Edit Employee Information</title>
         <link rel="stylesheet" type="text/css" href="main/scripts/script.js">
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #e5ecd9;
+                color: #333333;
+                margin: 0;
+                padding: 0;
+            }
+            .header-banner {
+                background-color: #435d49;
+                color: #ffffff;
+                padding: 15px 30px;
+                font-size: 20px;
+                font-weight: bold;
+                margin-bottom: 25px;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            }
+            .container {
+                max-width: 750px;
+                margin: 0 auto;
+                padding: 0 20px 40px 20px;
+            }
+            h2 {
+                color: #435d49;
+                margin-top: 0;
+                border-bottom: 2px solid #435d49;
+                padding-bottom: 8px;
+            }
+            fieldset{
+                background-color: #f9faf7;
+                border: 1px solid #cbd5e1;
+                border-radius: 8px;
+                padding: 20px;
+                margin-bottom: 20px;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+            }
+            legend{
+                color: #435d49;
+                padding: 0 8px;
+                font-weight: bold;
+            }
+            label{
+                display: inline-block;
+                width: 180px;
+                font-weight: bold;
+                color: #4a5568;
+            }
+            input[type="text"], input[type="date"], select {
+                padding: 6px 10px;
+                border: 1px solid #cbd5e1;
+                border-radius: 4px;
+                width: 250px;
+                box-sizing: border-box;
+            }
+            input[type="submit"] {
+                background-color: #435d49;
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                font-weight: bold;
+                border-radius: 4px;
+                cursor: pointer;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            input[type="submit"]:hover {
+                background-color: #354a3a;
+            }
+            input[type="reset"], .cancel-btn {
+                background-color: #ffffff;
+                color: #435d49;
+                border: 1px solid #435d49;
+                padding: 9px 20px;
+                font-weight: bold;
+                border-radius: 4px;
+                cursor: pointer;
+                text-decoration: none;
+                margin-left: 10px;
+                display: inline-block;
+            }
+            input[type="reset"]:hover, .cancel-btn:hover {
+                background-color: #f0f4f1;
+            }
+            
+            .alert-box{
+                padding: 12px;
+                border-radius: 6px;
+                margin-bottom: 15px;
+                font-weight: bold;
+            }
+        </style>
     </head>
     <body>
+        <!-- Top banner matching the main menu header color theme -->
+        <div class="header-banner">
+            Time and Attendance System
+        </div>
+
+        <!-- Layout container matching your max-width style definitions -->
+        <div class="container">
             <h2>Administrative Console: Edit Employee Information</h2>
 
             <%-- These will display feedback messages sent back from your Java Servlet --%>
