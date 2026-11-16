@@ -40,7 +40,7 @@
             + "by department and type.","/main/dailyreport.jsp", "no"};
     String[] attendance = {"Attendance Reports","Produce weekly Time Cards and the Hours Summary.","/main/attendance.jsp", "no"};
     String[] schedulePlanner = {"Weekly Schedule Planner","Add or change employees' weekly work schedules.",
-        "/main/schedulePlanner.jsp", "no"};
+        "/main/ScheduleServlet", "no"};
 
     // Your production-ready dropdown routing menu card definition
     String[] editEmployee = {"Edit Employee", "Open dynamic dropdown menu to choose and update employee profiles.", "/main/SelectEmployeeServlet", "no"};
