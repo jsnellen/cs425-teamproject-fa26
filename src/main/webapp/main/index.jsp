@@ -34,8 +34,8 @@
             + "history for the week.", "/main/punchediting.jsp", "no"};
     String [] addEmployee = {"Add New Employee", "Add a new employee to the system.", "/main/AddEmployeeServlet", "no"};
     String [] badgeLabels = {"Print Badge Label", "Print personalized bar code label for employee badges.", "/main/ReportServlet?report=badgereport", "yes"};
-    String [] employeeInfo = {"View Employee Information", "View an employee's name, department,"
-            + "type, shift class, or active status.", "/main/employeeInfo.jsp", "no"};
+    String [] viewEmployee = {"View Employee Information", "View an employee's name, department,"
+            + "type, shift class, or active status.", "/main/viewEmployeeServlet", "no"};
     String[] dailyReport = {"Daily Report","See which employees are present or absent at a given date and time, "
             + "by department and type.","/main/dailyreport.jsp", "no"};
     String[] attendance = {"Attendance Reports","Produce weekly Time Cards and the Hours Summary.","/main/attendance.jsp", "no"};
@@ -53,7 +53,7 @@
         items.add(punchEditing);
         items.add(addEmployee);
         items.add(badgeLabels);
-        items.add(employeeInfo);
+        items.add(viewEmployee);
         items.add(editEmployee); // Seamlessly blended into your teammate's dashboard view list
         items.add(schedulePlanner);
         items.add(attendance);
